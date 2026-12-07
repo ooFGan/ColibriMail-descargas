@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · ColibríMail</title>
+  <meta name="description" content="Política de privacidad de ColibríMail para Windows y Android.">
+  <meta name="theme-color" content="#14161a">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="img/icon-192.png">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/escena.js" defer></script>
+</head>
+<body class="pagina-legal">
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
+      <a class="marca" href="index.html" aria-label="ColibríMail, inicio">
+        <img class="marca-icono" src="img/icon-192.png" alt="" width="34" height="34">
+        <span class="marca-nombre">ColibríMail</span>
+      </a>
+
+      <button class="boton-menu" type="button" id="boton-menu" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Abrir menú de navegación">
+        <svg class="icono-svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="navegacion" id="navegacion-principal" aria-label="Secciones principales">
+        <ul class="navegacion-lista">
+          <li><a href="index.html#destaca">En qué destaca</a></li>
+          <li><a href="index.html#plataformas">Windows y Android</a></li>
+          <li><a href="index.html#ia">IA opcional</a></li>
+          <li><a href="index.html#seguridad">Seguridad</a></li>
+          <li><a class="nav-cta" href="index.html#descargas">Descargas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="legal-principal">
+    <div class="contenedor-legal">
+      <a class="volver-inicio" href="index.html">← Volver a la página principal</a>
+
+      <article class="tarjeta documento-legal">
+        <h1>Política de privacidad de ColibríMail</h1>
+        <p>Última actualización: 7 de diciembre de 2026. Se aplica a la aplicación para Windows y Android. Editor: HachidoriMail. Contacto: <a href="mailto:info@hachidorimail.com">info@hachidorimail.com</a>.</p>
+
+        <h2>En resumen</h2>
+        <p>ColibríMail es un programa de correo que funciona en tu dispositivo. No tenemos servidores que reciban tu correo, tu contraseña ni tus datos, y la aplicación no incluye publicidad ni telemetría.</p>
+
+        <h2>Qué se guarda en tu dispositivo</h2>
+        <ul>
+          <li>Los datos de tus cuentas. Las contraseñas y claves se guardan cifradas con las funciones de seguridad del sistema.</li>
+          <li>En Windows, una copia de tu correo y sus adjuntos, tus reglas, plantillas, tareas y estadísticas de uso (a qué horas lees o respondes). Nada de ello se nos envía.</li>
+        </ul>
+
+        <h2>Con quién se comunica la aplicación</h2>
+        <ul>
+          <li><strong>Tu proveedor de correo</strong>, para recibir y enviar mensajes.</li>
+          <li><strong>Un proveedor de inteligencia artificial (opcional)</strong>: Google, Anthropic u OpenAI, solo si lo activas con tu propia clave y aceptas el aviso. Se le envía el texto de los correos que procesas con la IA y, según la función, remitentes y asuntos. Si activas la organización o los resúmenes automáticos, ocurre al llegar correo. También puedes usar un modelo local (Ollama).</li>
+          <li><strong>Tu propia automatización n8n (opcional)</strong>: solo si configuras su dirección. Se envían la cuenta, remitente, destinatario, asunto, fecha y, en su caso, un resumen o el texto completo si lo marcas.</li>
+          <li><strong>Imágenes remotas</strong>: están bloqueadas salvo que decidas mostrarlas; al hacerlo, el servidor que las aloja puede saber que has abierto el mensaje.</li>
+        </ul>
+        <p>Si activas «Compartir configuración», tus reglas, plantillas, firma y tareas se guardan en una carpeta de tu propio buzón para usarlas en otros dispositivos.</p>
+        <p>Los servicios anteriores tratan los datos según sus propias políticas de privacidad.</p>
+
+        <h2>Descargas</h2>
+        <p>Esta web está alojada en GitHub Pages y los programas se descargan desde GitHub (GitHub, Inc.), que al servir las páginas y los archivos recibe datos técnicos como tu dirección IP, según su propia política de privacidad.</p>
+
+        <h2>Cómo borrar tus datos</h2>
+        <p>Puedes quitar una cuenta desde la aplicación, o desinstalarla y borrar su carpeta de datos (en Windows, <code>%APPDATA%\ColibriMail</code>). Tu correo en el servidor no se borra por ello.</p>
+
+        <h2>Tus derechos</h2>
+        <p>Como no recibimos tus datos, no podemos consultarlos ni modificarlos. Si nos escribes, usaremos tu correo solo para responderte. Puedes pedir que lo borremos y, si no estás conforme, reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <div class="pie-marca">
+        <img class="marca-icono" src="img/icon-192.png" alt="" width="28" height="28">
+        <div>
+          <strong>ColibríMail</strong>
+          <p>Editor: HachidoriMail · <a href="mailto:info@hachidorimail.com">info@hachidorimail.com</a></p>
+        </div>
+      </div>
+
+      <nav class="pie-enlaces" aria-label="Enlaces legales">
+        <a href="privacidad.html" aria-current="page">Política de privacidad</a>
+        <a href="aviso-legal.html">Aviso legal</a>
+      </nav>
+
+      <p class="pie-cookies">Esta web no utiliza cookies ni analítica.</p>
+    </div>
+  </footer>
+</body>
+</html>

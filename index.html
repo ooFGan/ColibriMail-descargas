@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ColibríMail · Correo para Windows y Android con IA opcional</title>
+  <meta name="description" content="ColibríMail es un cliente de correo propio para Windows y Android con inteligencia artificial opcional. Funciona con tu proveedor IMAP actual, sin intermediarios ni telemetría.">
+  <meta name="theme-color" content="#14161a">
+  <meta property="og:title" content="ColibríMail · Correo para Windows y Android">
+  <meta property="og:description" content="El correo de la empresa, en el PC y en el móvil, con inteligencia artificial opcional y sin servidores intermediarios.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hachidorimail.com/">
+  <meta property="og:image" content="https://hachidorimail.com/img/icono.jpg">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="img/icon-192.png">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script src="js/escena.js" defer></script>
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <canvas id="escena-fondo" class="escena-fondo" aria-hidden="true"></canvas>
+
+  <header class="cabecera" id="inicio">
+    <div class="contenedor cabecera-interior">
+      <a class="marca" href="#inicio" aria-label="ColibríMail, inicio">
+        <img class="marca-icono" src="img/icon-192.png" alt="" width="34" height="34">
+        <span class="marca-nombre">ColibríMail</span>
+      </a>
+
+      <button class="boton-menu" type="button" id="boton-menu" aria-expanded="false" aria-controls="navegacion-principal" aria-label="Abrir menú de navegación">
+        <svg class="icono-svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="navegacion" id="navegacion-principal" aria-label="Secciones principales">
+        <ul class="navegacion-lista">
+          <li><a href="#destaca">En qué destaca</a></li>
+          <li><a href="#plataformas">Windows y Android</a></li>
+          <li><a href="#ia">IA opcional</a></li>
+          <li><a href="#seguridad">Seguridad</a></li>
+          <li><a class="nav-cta" href="#descargas">Descargas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="guia-vuelo" aria-hidden="true">
+    <ol class="guia-puntos" id="guia-vuelo">
+      <li class="guia-punto activo" data-capitulo="0"><span>Inicio</span></li>
+      <li class="guia-punto" data-capitulo="1"><span>Destaca</span></li>
+      <li class="guia-punto" data-capitulo="2"><span>Plataformas</span></li>
+      <li class="guia-punto" data-capitulo="3"><span>IA</span></li>
+      <li class="guia-punto" data-capitulo="4"><span>Seguridad</span></li>
+      <li class="guia-punto" data-capitulo="5"><span>Descargas</span></li>
+    </ol>
+  </aside>
+
+  <main id="contenido">
+    <!-- CAPÍTULO 0 · HERO -->
+    <section class="seccion hero" data-capitulo="0" aria-labelledby="titulo-principal">
+      <div class="contenedor hero-rejilla">
+        <div class="hero-texto">
+          <p class="etiqueta-suave">
+            <span class="punto-verde" aria-hidden="true"></span>
+            Windows y Android · IMAP directo
+          </p>
+          <h1 id="titulo-principal">
+            El correo de tu empresa, en el PC y en el móvil, con inteligencia artificial opcional.
+          </h1>
+          <p class="hero-entradilla">
+            ColibríMail funciona con el correo que ya tienes —Arsys, Gmail o cualquier proveedor IMAP— entrando con tu dirección y tu contraseña (en Gmail, mediante contraseña de aplicación). Sin cambiar de proveedor y sin servidor intermediario.
+          </p>
+          <div class="hero-acciones">
+            <a class="boton boton-primario" href="#descargas">Descargar</a>
+            <a class="boton boton-secundario" href="#destaca">Descubrir funciones</a>
+          </div>
+          <ul class="hero-claves" aria-label="Principios clave">
+            <li>Directo con tu servidor</li>
+            <li>Sin telemetría ni publicidad</li>
+            <li>IA opcional y bajo confirmación</li>
+          </ul>
+        </div>
+
+        <div class="hero-escenario" aria-hidden="true">
+          <div class="escenario-halo"></div>
+          <p class="indicador-scroll">
+            <span class="indicador-linea"></span>
+            Desliza para guiar el vuelo
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 1 · EN QUÉ DESTACA -->
+    <section class="seccion seccion-destaca" id="destaca" data-capitulo="1" aria-labelledby="titulo-destaca">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="capitulo-etiqueta">En qué destaca</p>
+          <h2 id="titulo-destaca">Rápido para leer, claro para organizar y fiel a tus avisos</h2>
+          <p class="seccion-intro">
+            Diseñado para trabajar con correo real de empresa cada día: pide reglas en tu idioma, consulta datos dentro de tus hilos y no pierdas nunca un aviso importante.
+          </p>
+        </div>
+
+        <div class="demo-interactiva" aria-label="Ejemplos ilustrativos en un buzón de prueba">
+          <div class="demo-cabecera">
+            <div class="demo-ventana-puntos" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <p class="demo-titulo-barra">Buzón de prueba · ColibríMail para Windows</p>
+            <span class="demo-etiqueta-prueba">Ejemplo ilustrativo</span>
+          </div>
+
+          <div class="demo-selector" role="tablist" aria-label="Ejemplos de uso de la inteligencia artificial">
+            <button class="demo-tab activo" type="button" role="tab" id="tab-regla" aria-selected="true" aria-controls="panel-regla" data-demo-tab="regla">
+              Organizar con una frase
+            </button>
+            <button class="demo-tab" type="button" role="tab" id="tab-pregunta" aria-selected="false" aria-controls="panel-pregunta" data-demo-tab="pregunta">
+              Pregunta a tu correo
+            </button>
+            <button class="demo-tab" type="button" role="tab" id="tab-aviso" aria-selected="false" aria-controls="panel-aviso" data-demo-tab="aviso">
+              Sobre de aviso por color
+            </button>
+          </div>
+
+          <div class="demo-paneles">
+            <div class="demo-panel activo" id="panel-regla" role="tabpanel" aria-labelledby="tab-regla">
+              <div class="demo-mensaje-usuario">
+                <span class="demo-rol">Tu petición</span>
+                <p>«Los correos de pedidos a la carpeta Pedidos con el sobre en rojo»</p>
+              </div>
+              <div class="demo-respuesta">
+                <span class="demo-rol demo-rol-ia">Propuesta pendiente de tu confirmación</span>
+                <ul class="demo-pasos">
+                  <li>Crear carpeta <strong>Pedidos</strong> en el servidor IMAP.</li>
+                  <li>Mover automáticamente los mensajes nuevos de pedidos a esa carpeta.</li>
+                  <li>Asignar <span class="insignia-sobre sobre-rojo">sobre en rojo</span> en la barra de tareas hasta que los leas.</li>
+                </ul>
+                <p class="demo-nota">ColibríMail propone la regla y espera a que confirmes antes de cambiar nada.</p>
+              </div>
+            </div>
+
+            <div class="demo-panel" id="panel-pregunta" role="tabpanel" aria-labelledby="tab-pregunta">
+              <div class="demo-mensaje-usuario">
+                <span class="demo-rol">Tu pregunta</span>
+                <p>«¿Cuándo sale el pedido de guantes?»</p>
+              </div>
+              <div class="demo-respuesta">
+                <span class="demo-rol demo-rol-ia">Respuesta con citas a tus correos</span>
+                <p class="demo-cita-texto">
+                  La IA busca dentro de tu buzón, responde en lenguaje natural y enlaza exactamente los correos de los que extrae cada dato para que puedas comprobarlo al instante.
+                </p>
+                <div class="demo-fuentes" aria-hidden="true">
+                  <span class="fuente-chip">Cita · Confirmación de almacén</span>
+                  <span class="fuente-chip">Cita · Seguimiento de envío</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="demo-panel" id="panel-aviso" role="tabpanel" aria-labelledby="tab-aviso">
+              <div class="demo-mensaje-usuario">
+                <span class="demo-rol">Barra de tareas y bandeja del sistema</span>
+                <p>El sobre permanece visible hasta que lees el correo, aunque una regla lo haya llevado ya a una carpeta.</p>
+              </div>
+              <div class="demo-respuesta">
+                <span class="demo-rol demo-rol-ia">Identificación inmediata por color</span>
+                <div class="sobres-muestra">
+                  <span class="insignia-sobre sobre-rojo">Pedidos</span>
+                  <span class="insignia-sobre sobre-azul">Proveedores</span>
+                  <span class="insignia-sobre sobre-verde">Administración</span>
+                </div>
+                <p class="demo-nota">Con clic derecho en cada carpeta eliges el color de su sobre de aviso.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rejilla-pilares">
+          <article class="tarjeta pilar">
+            <div class="pilar-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path d="M4 6h16M4 12h10M4 18h7m9-6l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>IA que entiende lo que le pides</h3>
+            <p>Describe una regla en español y el programa la prepara: propone los cambios, tú confirmas y se aplica sin tocar nada por sorpresa.</p>
+          </article>
+
+          <article class="tarjeta pilar">
+            <div class="pilar-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M20 20l-3.8-3.8M8.5 11h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Pregunta a tu correo</h3>
+            <p>Haz preguntas directas sobre pedidos, fechas o conversaciones y recibe respuestas citando los mensajes concretos de origen.</p>
+          </article>
+
+          <article class="tarjeta pilar">
+            <div class="pilar-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Ningún aviso perdido</h3>
+            <p>El sobre se mantiene en la barra de tareas y junto al reloj hasta que abres el mensaje, incluso cuando se clasifica en una carpeta.</p>
+          </article>
+
+          <article class="tarjeta pilar">
+            <div class="pilar-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <rect x="2" y="4" width="13" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <rect x="16" y="8" width="6" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M6 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Lo mismo en todas partes</h3>
+            <p>Tu correo permanece en tu servidor IMAP y se sincroniza igual en la oficina, el portátil y el teléfono móvil.</p>
+          </article>
+
+          <article class="tarjeta pilar pilar-ancho">
+            <div class="pilar-icono pilar-icono-verde" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path d="M12 3l7 3v5c0 5-3.2 8.7-7 10-3.8-1.3-7-5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Sin intermediarios</h3>
+              <p>ColibríMail se conecta directamente con tu proveedor de correo. No existe un servidor nuestro en medio que almacene ni inspeccione tus mensajes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 2 · WINDOWS Y ANDROID -->
+    <section class="seccion seccion-plataformas" id="plataformas" data-capitulo="2" aria-labelledby="titulo-plataformas">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="capitulo-etiqueta">Windows y Android</p>
+          <h2 id="titulo-plataformas">Un escritorio completo y un móvil ágil sobre el mismo buzón</h2>
+          <p class="seccion-intro">
+            Todo lo necesario para gestionar correo profesional en Windows y responder desde cualquier lugar en Android.
+          </p>
+        </div>
+
+        <div class="bloque-plataforma">
+          <div class="bloque-plataforma-cabecera">
+            <div class="plataforma-icono" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24">
+                <rect x="2" y="4" width="20" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M8 20h8M12 17v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Programa de escritorio (Windows)</h3>
+              <p>Multicuenta, organización avanzada, avisos persistentes y conexión con tus propias automatizaciones.</p>
+            </div>
+          </div>
+
+          <div class="rejilla-tres">
+            <article class="tarjeta">
+              <h4>Leer y escribir</h4>
+              <ul class="lista-funciones">
+                <li>Varias cuentas a la vez con pestañas <strong>Principal</strong>, <strong>Promociones</strong>, <strong>Social</strong> y <strong>Notificaciones</strong>.</li>
+                <li>Responder, responder a todos y reenviar con editor con formato, copia oculta y firmas.</li>
+                <li>Plantillas, borradores con autoguardado, deshacer envío y envío programado.</li>
+                <li>Conversaciones agrupadas y atajos de teclado.</li>
+                <li>Respuesta automática de fuera de la oficina.</li>
+              </ul>
+            </article>
+
+            <article class="tarjeta">
+              <h4>Organizar y automatizar</h4>
+              <ul class="lista-funciones">
+                <li>Carpetas por remitente creadas en el servidor al aceptar la regla, con reparto automático.</li>
+                <li><strong>Códigos de acceso temporales</strong> copiables con un clic y clic derecho para copiar o buscar en Google.</li>
+                <li>Conecta tu propio <strong>n8n</strong> con la regla «Avisar a n8n» al llegar correo.</li>
+                <li>Color de sobre por carpeta, cambio de nombre o borrado sin perder correos.</li>
+                <li>Etiquetas, destacados, archivo, spam, papelera con restauración, posponer, silenciar, lista de tareas y selección múltiple.</li>
+              </ul>
+            </article>
+
+            <article class="tarjeta">
+              <h4>Encontrar, avisos y comodidad</h4>
+              <ul class="lista-funciones">
+                <li>Búsqueda instantánea, incluso sin escribir acentos.</li>
+                <li>Filtros avanzados por remitente, asunto, texto, fechas, sin leer o con adjuntos.</li>
+                <li>Notificación y sobre de color en la barra de tareas y junto al reloj, con inicio junto a Windows.</li>
+                <li>Paneles redimensionables, menú ocultable, tema claro u oscuro, color, densidad y tamaño de letra.</li>
+                <li>Importación y exportación de correo en formatos <code>.eml</code> y <code>.mbox</code>.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="bloque-plataforma bloque-android">
+          <div class="android-rejilla">
+            <div class="android-contenido">
+              <div class="bloque-plataforma-cabecera">
+                <div class="plataforma-icono plataforma-icono-verde" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="24" height="24">
+                    <rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M10 18h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>App para Android</h3>
+                  <p>Tu mismo buzón en el bolsillo, con todas las carpetas en español y ayuda de IA para responder rápido.</p>
+                </div>
+              </div>
+
+              <ul class="lista-funciones lista-dos-columnas">
+                <li>Entrada directa con tu dirección y tu contraseña (en Gmail, mediante contraseña de aplicación).</li>
+                <li>Todas las carpetas del servidor, en español.</li>
+                <li>Bandeja con no leídos resaltados y búsqueda en todo el buzón.</li>
+                <li>Leer, responder, responder a todos y redactar.</li>
+                <li>Destacar, archivar, marcar como spam y eliminar.</li>
+                <li>Adjuntos: ver, abrir, guardar y enviar.</li>
+                <li>Botón <strong>«Enviar a n8n»</strong> para lanzar tus flujos desde el móvil.</li>
+                <li><strong>IA integrada:</strong> resumir un correo y sugerir respuestas.</li>
+              </ul>
+            </div>
+
+            <div class="android-resumen tarjeta" aria-label="Resumen de funciones en Android">
+              <p class="mini-etiqueta">En tu mano</p>
+              <ul class="android-chips">
+                <li>Carpetas IMAP en español</li>
+                <li>Búsqueda completa en el buzón</li>
+                <li>Resúmenes y respuestas con IA</li>
+                <li>Adjuntos completos</li>
+                <li>Botón «Enviar a n8n»</li>
+              </ul>
+              <p class="android-nota">
+                Compatible con la misma configuración de servidor que utilizas en Windows.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 3 · INTELIGENCIA ARTIFICIAL -->
+    <section class="seccion seccion-ia" id="ia" data-capitulo="3" aria-labelledby="titulo-ia">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="capitulo-etiqueta">Inteligencia artificial opcional</p>
+          <h2 id="titulo-ia">Tú decides si la activas y qué modelo utilizas</h2>
+          <p class="seccion-intro">
+            La IA nunca es obligatoria. Si decides activarla, funciona con tu propia clave en Google Gemini, Anthropic Claude u OpenAI, y en el escritorio también con un modelo local mediante Ollama que no envía nada fuera de tu equipo.
+          </p>
+        </div>
+
+        <div class="proveedores-lista" aria-label="Proveedores de inteligencia artificial compatibles">
+          <span class="proveedor-chip">Google Gemini</span>
+          <span class="proveedor-chip">Anthropic Claude</span>
+          <span class="proveedor-chip">OpenAI</span>
+          <span class="proveedor-chip proveedor-local">Ollama · Local en escritorio</span>
+        </div>
+
+        <div class="tarjeta tabla-envoltura">
+          <table class="tabla-ia">
+            <caption>Disponibilidad de funciones de inteligencia artificial por plataforma</caption>
+            <thead>
+              <tr>
+                <th scope="col">Función</th>
+                <th scope="col">Escritorio</th>
+                <th scope="col">Móvil</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Sugerir respuestas</th>
+                <td><span class="estado-si">Sí</span></td>
+                <td><span class="estado-si">Sí</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Resumir (en el móvil, un correo suelto)</th>
+                <td><span class="estado-si">Sí</span></td>
+                <td><span class="estado-si">Sí</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Preguntar al correo en lenguaje natural</th>
+                <td><span class="estado-si">Sí</span></td>
+                <td><span class="estado-si">Sí</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Organizar con una frase, con confirmación</th>
+                <td><span class="estado-si">Sí</span></td>
+                <td><span class="estado-no">Todavía no</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Clasificar por categorías</th>
+                <td><span class="estado-si">Sí</span></td>
+                <td><span class="estado-no">Todavía no</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Explicar el contexto de un mensaje</th>
+                <td><span class="estado-si">Sí</span></td>
+                <td><span class="estado-si">Sí</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 4 · SEGURIDAD Y PRIVACIDAD -->
+    <section class="seccion seccion-seguridad" id="seguridad" data-capitulo="4" aria-labelledby="titulo-seguridad">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="capitulo-etiqueta etiqueta-verde">Seguridad y privacidad</p>
+          <h2 id="titulo-seguridad">Tu correo se queda bajo tu control</h2>
+          <p class="seccion-intro">
+            ColibríMail está diseñado sin telemetría, sin publicidad y sin pasar tus mensajes por servidores propios.
+          </p>
+        </div>
+
+        <div class="rejilla-seguridad">
+          <article class="tarjeta tarjeta-seguridad">
+            <h3>IA con consentimiento y solo lectura</h3>
+            <p>Pide tu permiso antes del primer uso y solo devuelve texto: no puede enviar correos ni borrar mensajes por sí sola.</p>
+          </article>
+
+          <article class="tarjeta tarjeta-seguridad">
+            <h3>Confirmación antes de reorganizar</h3>
+            <p>Ninguna regla ni movimiento de carpetas se ejecuta sin tu confirmación explícita.</p>
+          </article>
+
+          <article class="tarjeta tarjeta-seguridad">
+            <h3>Credenciales cifradas en el equipo</h3>
+            <p>Las contraseñas y claves se guardan cifradas en cada dispositivo mediante las funciones de seguridad del sistema.</p>
+          </article>
+
+          <article class="tarjeta tarjeta-seguridad">
+            <h3>Bloqueo de rastreo y código</h3>
+            <p>Los correos con formato no pueden ejecutar código y las imágenes remotas se bloquean para que el remitente no sepa cuándo abres el mensaje.</p>
+          </article>
+
+          <article class="tarjeta tarjeta-seguridad">
+            <h3>Alerta ante adjuntos sospechosos</h3>
+            <p>El programa avisa ante archivos adjuntos peligrosos o disfrazados antes de abrirlos.</p>
+          </article>
+
+          <article class="tarjeta tarjeta-seguridad">
+            <h3>Conexión cifrada y sin telemetría</h3>
+            <p>La conexión con tu correo va cifrada y se verifica el certificado. Sin rastreo de uso ni servidores intermediarios.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 5 · DESCARGAS Y ESTADO ACTUAL -->
+    <section class="seccion seccion-descargas" id="descargas" data-capitulo="5" aria-labelledby="titulo-descargas">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="capitulo-etiqueta">Descargas</p>
+          <h2 id="titulo-descargas">Descarga para Windows y Android</h2>
+          <p class="seccion-intro">
+            Versión 1.0.0, gratuita. Los archivos se sirven desde nuestro repositorio oficial en GitHub.
+          </p>
+        </div>
+
+        <div class="rejilla-descargas">
+          <article class="tarjeta tarjeta-descarga">
+            <div class="descarga-cabecera">
+              <div class="plataforma-icono" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <rect x="2" y="4" width="20" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M8 20h8M12 17v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Windows</h3>
+                <p class="descarga-sub">Aplicación de escritorio</p>
+              </div>
+            </div>
+            <div class="descarga-pie">
+              <a class="boton boton-primario" href="https://github.com/ooFGan/ColibriMail-descargas/releases/download/v1.0.0/ColibriMail-1.0.0.exe" rel="noopener">Descargar para Windows</a>
+              <p class="descarga-nota">Se abre sin instalar. Como aún no está firmado, Windows puede avisar: «Más información» → «Ejecutar de todas formas». Pronto en Microsoft Store.</p>
+              <p class="descarga-huella">SHA-256: <code>9fd5c3cef0aa9551b0c13730b724fa401a694b62eab0921d24b35411480f37bd</code></p>
+            </div>
+          </article>
+
+          <article class="tarjeta tarjeta-descarga">
+            <div class="descarga-cabecera">
+              <div class="plataforma-icono plataforma-icono-verde" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M10 18h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Android</h3>
+                <p class="descarga-sub">Aplicación móvil</p>
+              </div>
+            </div>
+            <div class="descarga-pie">
+              <a class="boton boton-primario" href="https://github.com/ooFGan/ColibriMail-descargas/releases/download/v1.0.0/ColibriMail-1.0.0.apk" rel="noopener">Descargar APK</a>
+              <p class="descarga-nota">Android te pedirá permiso para instalar apps desde el navegador.</p>
+              <p class="descarga-huella">SHA-256: <code>8aa495590586dd649c23af94bd7faadc6693f23b24bcbe5a37fd32c7cc6ffe12</code></p>
+            </div>
+          </article>
+        </div>
+
+        <p class="nota-escritorio">Los envíos programados y el reparto automático funcionan con el programa de escritorio abierto.</p>
+
+        <div class="contacto-banda tarjeta">
+          <div>
+            <h3>¿Quieres escribirnos sobre ColibríMail?</h3>
+            <p>Si tienes alguna consulta sobre el proyecto o las próximas versiones, puedes contactar directamente por correo.</p>
+          </div>
+          <a class="boton boton-primario" href="mailto:info@hachidorimail.com">info@hachidorimail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <div class="pie-marca">
+        <img class="marca-icono" src="img/icon-192.png" alt="" width="28" height="28">
+        <div>
+          <strong>ColibríMail</strong>
+          <p>Editor: HachidoriMail · <a href="mailto:info@hachidorimail.com">info@hachidorimail.com</a></p>
+        </div>
+      </div>
+
+      <nav class="pie-enlaces" aria-label="Enlaces legales">
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="aviso-legal.html">Aviso legal</a>
+      </nav>
+
+      <p class="pie-cookies">Esta web no utiliza cookies ni analítica.</p>
+    </div>
+  </footer>
+</body>
+</html>
