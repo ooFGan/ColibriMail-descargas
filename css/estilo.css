@@ -971,7 +971,7 @@ h4 {
 .tarjeta-descarga {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 1.15rem;
 }
 
