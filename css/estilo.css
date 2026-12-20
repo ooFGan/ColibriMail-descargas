@@ -1418,3 +1418,5 @@ h4 {
 .descarga-nota { margin-top: .75rem; font-size: .85rem; opacity: .8; }
 .descarga-huella { margin-top: .5rem; font-size: .75rem; opacity: .7; }
 .descarga-huella code { word-break: break-all; }
+
+.descarga-pie .boton + .boton { margin-top: 0.6rem; }
