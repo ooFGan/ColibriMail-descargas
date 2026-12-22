@@ -1,8 +1,8 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.hachidorimail.com" }], "destination": "https://hachidorimail.com/:path*", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "hachidorimail-web.vercel.app" }], "destination": "https://hachidorimail.com/:path*", "permanent": true }
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "www.hachidorimail.com" }], "destination": "https://hachidorimail.com/$1", "permanent": true },
+    { "source": "/(.*)", "has": [{ "type": "host", "value": "hachidorimail-web.vercel.app" }], "destination": "https://hachidorimail.com/$1", "permanent": true }
   ],
   "headers": [
     {
