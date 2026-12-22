@@ -1420,3 +1420,7 @@ h4 {
 .descarga-huella code { word-break: break-all; }
 
 .descarga-pie .boton + .boton { margin-top: 0.6rem; }
+
+.descarga-comprobar { margin: 1.5rem 0; }
+.descarga-comprobar h3 { margin-bottom: .5rem; }
+.descarga-comprobar code { word-break: break-all; }

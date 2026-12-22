@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aviso legal · ColibríMail</title>
@@ -10,8 +10,8 @@
   <meta name="theme-color" content="#14161a">
   <link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
   <link rel="apple-touch-icon" sizes="192x192" href="img/icon-192.png">
-  <link rel="stylesheet" href="css/estilo.css">
-  <script src="js/escena.js" defer></script>
+  <link rel="stylesheet" href="css/estilo.css" integrity="sha384-sxvpu0HJMXbGh3nwGu8OTs/rY+LS7v5TILmoOPE3jRggNSYnb5mpGxw+31KXXxtx">
+  <script src="js/escena.js" defer integrity="sha384-INy+uXPuH9JABU83L0eZMOvjoXvo5i64e97572orqQkDx63d6cuUrakG9ckjvFrH"></script>
 </head>
 <body class="pagina-legal">
   <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
