@@ -47,7 +47,7 @@
 
       <article class="tarjeta documento-legal">
         <h1>Política de privacidad de ColibríMail</h1>
-        <p>Última actualización: 19 de diciembre de 2026. Se aplica a la aplicación para Windows y Android. Editor: HachidoriMail. Contacto: <a href="mailto:info@hachidorimail.com">info@hachidorimail.com</a>.</p>
+        <p>Última actualización: 23 de diciembre de 2026. Se aplica a la aplicación para Windows y Android. Editor: HachidoriMail. Contacto: <a href="mailto:info@hachidorimail.com">info@hachidorimail.com</a>.</p>
 
         <h2>En resumen</h2>
         <p>ColibríMail es un programa de correo que funciona en tu dispositivo. No tenemos servidores que reciban tu correo, tu contraseña ni tus datos, y la aplicación no incluye publicidad ni telemetría.</p>
@@ -56,6 +56,7 @@
         <ul>
           <li>Los datos de tus cuentas. Las contraseñas y claves se guardan cifradas con las funciones de seguridad del sistema.</li>
           <li>En Windows, una copia de tu correo y sus adjuntos, tus reglas, plantillas, tareas y estadísticas de uso (a qué horas lees o respondes). Nada de ello se nos envía. Desde la versión 1.0.11 esa copia se guarda cifrada en tu equipo; la clave de recuperación te la muestra la aplicación y solo tú la conservas (no la tenemos ni podemos recuperarla).</li>
+          <li>Tu calendario: eventos, invitados y avisos.</li>
         </ul>
 
         <h2>Con quién se comunica la aplicación</h2>
@@ -65,11 +66,19 @@
           <li><strong>Tu propia automatización n8n (opcional)</strong>: solo si configuras su dirección. Se envían la cuenta, remitente, destinatario, asunto, fecha y, en su caso, un resumen o el texto completo si lo marcas.</li>
           <li><strong>Imágenes remotas</strong>: están bloqueadas salvo que decidas mostrarlas; al hacerlo, el servidor que las aloja puede saber que has abierto el mensaje.</li>
         </ul>
-        <p>Si activas «Compartir configuración», tus reglas, plantillas, firma y tareas se guardan en una carpeta de tu propio buzón para usarlas en otros dispositivos.</p>
-        <p>Los servicios anteriores tratan los datos según sus propias políticas de privacidad.</p>
+        <p>Estos servicios tratan los datos según sus propias políticas de privacidad.</p>
 
-        <h2>Descargas</h2>
-        <p>Esta web está alojada en GitHub Pages y los programas se descargan desde GitHub (GitHub, Inc.), que al servir las páginas y los archivos recibe datos técnicos como tu dirección IP, según su propia política de privacidad.</p>
+        <h2>Calendario</h2>
+        <ul>
+          <li><strong>Sincronización</strong>: en las cuentas IMAP, los eventos se guardan también en una carpeta de tu propio buzón (<code>ColibriCalendario</code>) para que los veas en tus otros dispositivos. Tu proveedor de correo los almacena igual que tus mensajes. En las cuentas POP3, y si eliges «solo en este equipo», no salen de tu dispositivo.</li>
+          <li><strong>Invitaciones</strong>: si invitas a alguien o respondes a una invitación, se envía un correo a esas personas con los datos del evento. Las respuestas que recibes se leen en tu dispositivo para apuntarlas en el evento.</li>
+          <li><strong>Inteligencia artificial (opcional)</strong>: si usas la caja de IA del calendario, se envían al proveedor que hayas elegido tu petición y el título, la fecha, la hora y el lugar de tus eventos, desde la última semana hasta los próximos 60 días. La aplicación te avisa la primera vez. Con un modelo local (Ollama, en Windows) no sale nada de tu equipo.</li>
+        </ul>
+
+        <h2>Configuración compartida</h2>
+        <p>Si activas «Compartir configuración», tus reglas, plantillas, firma y tareas se guardan en una carpeta de tu propio buzón para usarlas en otros dispositivos.</p>
+        <h2>Esta web y las descargas</h2>
+        <p>Esta web está alojada en Vercel (Vercel Inc.) y los programas se descargan desde GitHub (GitHub, Inc.). Al servir las páginas y los archivos, ambas empresas reciben datos técnicos como tu dirección IP, según sus propias políticas de privacidad.</p>
 
         <h2>Cómo borrar tus datos</h2>
         <p>Puedes quitar una cuenta desde la aplicación, o desinstalarla y borrar su carpeta de datos (en Windows, <code>%APPDATA%\ColibriMail</code>). Tu correo en el servidor no se borra por ello.</p>
